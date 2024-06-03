@@ -57,6 +57,7 @@ src {
    * handleItemClick
 
 To edit:
+
 Adjusting logic in handelItemClick can modify how many accordian items can be opened at a given time. More properties can be passed to AccordianIdem. Styling changes may be made in the css.
 
 # AdminDialog.js:
