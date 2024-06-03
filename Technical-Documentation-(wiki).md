@@ -84,6 +84,8 @@ Adjusting logic in handelItemClick can modify how many accordian items can be op
 
 To edit:
 
+To include additional information to be sent for authentication handleAuth can be edited for this purpose, the respective state should reflect any of these changes. Any styling changes may be done through the css.
+
 # App.js:
 
   State:
@@ -126,7 +128,9 @@ To edit:
    * toggleBusinessObligationsOptions
 
 To edit:
-  
+ 
+To add or remove any filter options from the filter component, either a new category can be created, or another subcategory can be created. The css will have to be changed to reflect these changes in filter options. To add or remove highlighted regions from the filter options the selectedRegions.json file in Map.js should be modified. In addition, any removal or addition of options should be reflected in the selectedRegions.json file. 
+
 # Map:
 
 //empty for now
@@ -151,6 +155,7 @@ To edit:
 
 To edit:
 
+Additional new React components to handle different user interactions may be added. If additional user interaction controls are added the state and handler consts must reflect these changes to be operational. 
 
 # MapToggle.js:
   
@@ -163,6 +168,8 @@ To edit:
    * handleClick
 
 To edit:
+
+Additional toggle options may be added. Each new toggle option requires updating the conditional rendering and event handling.
 
 # useWindowDimensions.js:
 
@@ -178,7 +185,8 @@ To edit:
    * useEffect
 
 To edit:
-//empty for now
+
+Additional information and more responsive behaviors could be adjusted by editing the windowDimensions object. To extend functionality of the hook, caching may be utilized to minimize the been for reinitialization. 
 
 # API.js:
   
