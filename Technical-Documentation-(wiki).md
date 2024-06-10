@@ -133,7 +133,45 @@ To add or remove any filter options from the filter component, either a new cate
 
 # Map:
 
-//empty for now
+  Props:
+   * isUS
+   * filterOption
+   * comparing
+   * setComparing
+   * admin
+   * setAdmin
+   * setFilterOpen
+
+  State:
+   * currCode
+   * modal
+   * currRegion
+   * modalInfo
+   * selectedRegions
+   * regionsConfig
+
+  Hooks:
+   * useWindowDimensions
+
+  Effects:
+   * useEffect  
+
+  Consts:
+   * getRegionName
+   * addRegionToConfig
+   * clearRegionsConfig
+   * handleCloseModal
+   * handleRegionSelected
+
+  Style:
+   * regionStyles
+
+  Interaction (Map):
+  * VectorMap
+
+To Edit:
+
+Editing to the Map component should be done with care. Additional features may be added by adjusting regionStyles and regionConfig. Additionally, states and regions to be highlighted from the filter component can be adjusted by editing the stateMap.json file inside the Map component.
 
 # MapContainer.js:
 
@@ -246,3 +284,4 @@ The code checks if the law model exists, if it does not exist a new model is cre
 To edit:
 
 Additional fields may be added to the usLawChema for expansion and new data. 
+
