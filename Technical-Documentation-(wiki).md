@@ -149,6 +149,8 @@ To add or remove any filter options from the filter component, either a new cate
    * modalInfo
    * selectedRegions
    * regionsConfig
+   * prevStateList
+   * regionsConfig
 
   Hooks:
    * useWindowDimensions
@@ -158,16 +160,22 @@ To add or remove any filter options from the filter component, either a new cate
 
   Consts:
    * getRegionName
+   * addRegion
    * addRegionToConfig
    * clearRegionsConfig
    * handleCloseModal
    * handleRegionSelected
+   * handleCompareClicked
 
   Style:
    * regionStyles
 
-  Interaction (Map):
+  Map Import:
   * VectorMap
+
+  Integration:
+   * handleSingleStateRetrieval
+   * handleCompareCall
 
 To Edit:
 
@@ -211,7 +219,17 @@ Additional toggle options may be added. Each new toggle option requires updating
 
 # Modal.js
 
-//add
+  Props:
+   * openModal
+   * closeModal
+   * handleCompareClicked
+   * comparing
+   * modalInfo
+   * admin
+   * setAdmin
+
+  State:
+   * editable
 
 # useWindowDimensions.js:
 
