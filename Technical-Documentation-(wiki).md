@@ -209,6 +209,10 @@ To edit:
 
 Additional toggle options may be added. Each new toggle option requires updating the conditional rendering and event handling.
 
+# Modal.js
+
+//add
+
 # useWindowDimensions.js:
 
   Functionality:
