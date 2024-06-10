@@ -231,6 +231,19 @@ Additional toggle options may be added. Each new toggle option requires updating
   State:
    * editable
 
+  Consts:
+   * handleSetEditable
+   * displayEditableObject
+
+  Children Components:
+   * LawTabs
+   * ComprehensiveLaw
+   * OtherLaws
+
+To Edit:
+
+Any edits done to the Modal component should be done with care, as it is integral in displaying information about the various privacy laws. Any styling changes that are desirable may be made either inside the modal.js or the various files inside of Modal. Changes may be made to dynamically load content, improvement on the interfact, and performance optimizations may be adjusted.
+
 # useWindowDimensions.js:
 
   Functionality:
